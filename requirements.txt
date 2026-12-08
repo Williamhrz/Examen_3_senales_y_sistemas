@@ -1,0 +1,7 @@
+# Dependencias directas del proyecto (las transitivas las resuelve pip)
+control==0.10.2
+ipykernel==7.4.0
+matplotlib==3.11.2
+numpy==2.5.5
+scipy==1.18.1
+sympy==1.14.0
