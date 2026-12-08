@@ -18,3 +18,6 @@ Thumbs.db
 
 # Assets locales / herramientas
 .atl/
+
+# Enunciado (no se versiona)
+Taller*.pdf
